@@ -1,0 +1,1 @@
+Catch incompatible tool contract changes before existing agent clients deploy.
